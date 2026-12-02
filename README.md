@@ -1,5 +1,3 @@
-# ujian_praktik_kk2_version_control
-
 # JAWABAN UJIAN PRAKTIK KK2
 ## VERSION CONTROL SYSTEM
 
